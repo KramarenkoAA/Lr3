@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube Layout (Flexbox)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-left">
+        <div class="menu">☰</div>
+        <div class="logo">YouTube</div>
+    </div>
+
+    <div class="header-center">
+        <input type="text" placeholder="Пошук">
+        <button>🔍</button>
+    </div>
+
+    <div class="header-right">
+        <div class="icon">📹</div>
+        <div class="icon">🔔</div>
+        <div class="profile">A</div>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="nav-item active">🏠 Головна</div>
+        <div class="nav-item">🎬 Shorts</div>
+        <div class="nav-item">📺 Підписки</div>
+        <hr>
+        <div class="nav-item">📚 Бібліотека</div>
+        <div class="nav-item">🕒 Історія</div>
+        <div class="nav-item">▶ Ваші відео</div>
+        <div class="nav-item">⏱ Переглянути пізніше</div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <div class="videos">
+
+            <div class="video-card">
+                <div class="thumb"></div>
+                <div class="info">
+                    <div class="avatar"></div>
+                    <div>
+                        <h4>Гроші</h4>
+                        <p>Кошторис</p>
+                        <span>125 тис. переглядів</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumb"></div>
+                <div class="info">
+                    <div class="avatar"></div>
+                    <div>
+                        <h4>Висновок</h4>
+                        <p>Truth</p>
+                        <span>54 тис. переглядів</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumb"></div>
+                <div class="info">
+                    <div class="avatar"></div>
+                    <div>
+                        <h4>Flexbox</h4>
+                        <p>Навчальний канал</p>
+                        <span>10 тис. переглядів</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumb"></div>
+                <div class="info">
+                    <div class="avatar"></div>
+                    <div>
+                        <h4>HTML + CSS</h4>
+                        <p>Frontend UA</p>
+                        <span>8 тис. переглядів</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+</body>
+</html>

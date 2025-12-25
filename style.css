@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-left,
+.header-center,
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 15px;
+    color: red;
+}
+
+.header-center input {
+    width: 400px;
+    padding: 6px;
+    border: 1px solid #ccc;
+}
+
+.header-center button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.icon, .menu {
+    font-size: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.profile {
+    background: #1976d2;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    border-right: 1px solid #ddd;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-item {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #f2f2f2;
+}
+
+.sidebar hr {
+    margin: 10px 0;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+/* VIDEOS GRID */
+.videos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* VIDEO CARD */
+.video-card {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+}
+
+.thumb {
+    height: 160px;
+    background: #ccc;
+    border-radius: 10px;
+}
+
+.info {
+    display: flex;
+    margin-top: 10px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    background: gray;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.info h4 {
+    font-size: 14px;
+}
+
+.info p {
+    font-size: 13px;
+    color: gray;
+}
+
+.info span {
+    font-size: 12px;
+    color: gray;
+}
